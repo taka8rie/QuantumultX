@@ -9,6 +9,8 @@
 # TOTAL: 21
 
 # Core domains
+HOST-SUFFIX,claude.app,Claude
+HOST-SUFFIX,claudemcpcontent.com,Claude
 HOST-SUFFIX,anthropic.com,Claude
 HOST-SUFFIX,claude.ai,Claude
 HOST-SUFFIX,claude.com,Claude
